@@ -1,0 +1,28 @@
+{
+  "name": "claude-skill-google-maps-photo-download",
+  "owner": {
+    "name": "John Cole",
+    "email": "29712567+johnisanerd@users.noreply.github.com"
+  },
+  "metadata": {
+    "description": "Bulk download every photo a place has on Google Maps, as structured rows.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "apify-google-maps-photo-download",
+      "source": "./apify-google-maps-photo-download",
+      "skills": "./",
+      "description": "Google maps photo download. Bulk download every photo a place has on Google Maps, as structured rows.",
+      "keywords": [
+        "apify",
+        "google-maps",
+        "photos",
+        "mcp",
+        "claude"
+      ],
+      "category": "data-extraction",
+      "version": "1.0.0"
+    }
+  ]
+}
